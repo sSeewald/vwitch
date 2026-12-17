@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.4](https://github.com/sSeewald/vwitch/compare/v1.2.3...v1.2.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* bump Go to 1.27.5 and golang.org/x/net to 0.65.0 ([#26](https://github.com/sSeewald/vwitch/issues/26)) ([5ba3721](https://github.com/sSeewald/vwitch/commit/5ba372196bb67c7de0feb488174d713aa8718f95))
+
 ## [1.2.3](https://github.com/sSeewald/vwitch/compare/v1.2.2...v1.2.3) (2026-11-06)
 
 
