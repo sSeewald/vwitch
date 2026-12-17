@@ -6,7 +6,7 @@
 # container root, but with every capability dropped except NET_ADMIN,
 # NET_RAW and NET_BIND_SERVICE, no-new-privileges and a read-only rootfs.
 # See examples/docker/compose.yaml.
-FROM --platform=$BUILDPLATFORM golang:1.27.3-trixie@sha256:af1bfc2614ebb1dbd31af514b78740fd678850e76498762b425ecee4c5c6ea80 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS build
 ARG VERSION=dev
 ARG TARGETOS TARGETARCH
 WORKDIR /src

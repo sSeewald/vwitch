@@ -11,7 +11,7 @@ test:
 
 # Unit tests including the linux-only ones (nftables expressions, netlink)
 test-linux:
-	docker run --rm -v "$(CURDIR)":/src -w /src golang:1.27.3-trixie go test ./...
+	docker run --rm -v "$(CURDIR)":/src -w /src golang:1.27.5-trixie go test ./...
 
 lint:
 	test -z "$$(gofmt -l .)" || (gofmt -l . && exit 1)
